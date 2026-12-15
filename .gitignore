@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+/Data/*
+!/Data/features_30_sec.csv
+/Machine Learning/
+/Foundation AI _ DS/
+/*.xlsx
